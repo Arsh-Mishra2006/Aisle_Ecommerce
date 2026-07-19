@@ -1,0 +1,26 @@
+export const CATEGORIES = [
+  { id: "electronics", name: "Electronics", subcategories: ["Speakers", "Smart Home", "Accessories"] },
+  { id: "phones", name: "Phones", subcategories: ["Smartphones", "Cases", "Chargers"] },
+  { id: "laptops", name: "Laptops", subcategories: ["Ultrabooks", "Gaming Laptops", "Accessories"] },
+  { id: "headphones", name: "Headphones", subcategories: ["Over-Ear", "Earbuds", "Gaming Headsets"] },
+  { id: "cameras", name: "Cameras", subcategories: ["Mirrorless", "Action Cams", "Lenses"] },
+  { id: "watches", name: "Watches", subcategories: ["Smartwatches", "Analog", "Digital"] },
+  { id: "gaming", name: "Gaming", subcategories: ["Consoles", "Accessories", "PC Gaming"] },
+  { id: "men", name: "Men's Fashion", subcategories: ["Shirts", "Jackets", "Jeans"] },
+  { id: "women", name: "Women's Fashion", subcategories: ["Dresses", "Tops", "Jackets"] },
+  { id: "shoes", name: "Shoes", subcategories: ["Sneakers", "Boots", "Sandals"] },
+  { id: "accessories", name: "Accessories", subcategories: ["Bags", "Belts", "Sunglasses"] },
+  { id: "furniture", name: "Furniture", subcategories: ["Sofas", "Chairs", "Tables"] },
+  { id: "home-decor", name: "Home Decor", subcategories: ["Lighting", "Wall Art", "Rugs"] },
+  { id: "kitchen", name: "Kitchen", subcategories: ["Cookware", "Appliances", "Utensils"] },
+  { id: "beauty", name: "Beauty", subcategories: ["Skincare", "Makeup", "Haircare"] },
+  { id: "books", name: "Books", subcategories: ["Fiction", "Non-fiction", "Comics"] },
+  { id: "fitness", name: "Fitness", subcategories: ["Equipment", "Apparel", "Supplements"] },
+  { id: "sports", name: "Sports", subcategories: ["Outdoor", "Team Sports", "Cycling"] },
+  { id: "groceries", name: "Groceries", subcategories: ["Snacks", "Beverages", "Pantry"] },
+  { id: "baby", name: "Baby", subcategories: ["Toys", "Clothing", "Feeding"] },
+  { id: "pet", name: "Pet", subcategories: ["Dog", "Cat", "Accessories"] },
+  { id: "stationery", name: "Stationery", subcategories: ["Notebooks", "Pens", "Organizers"] },
+];
+
+export const CATEGORY_MAP = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
